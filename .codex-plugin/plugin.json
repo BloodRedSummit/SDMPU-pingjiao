@@ -1,0 +1,18 @@
+{
+  "name": "sdmpu-pingjiao",
+  "version": "1.1.0",
+  "description": "SDMPU评教，山东医药大学学生评教 Agent 技能。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SDMPU评教",
+    "shortDescription": "清点本学期待评教师和课程，按授权填写并核验结果",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "只读检查本学期学生评教状态，不提交任何评价。"
+    ]
+  }
+}

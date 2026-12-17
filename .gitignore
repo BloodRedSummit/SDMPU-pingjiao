@@ -1,0 +1,23 @@
+# Runtime and private data
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.jsonl
+*.json
+!/.codex-plugin/plugin.json
+*.log
+*.csv
+*.zip
+*.png
+*.jpg
+*.har
+*.html
+*.sqlite*
+*.txt
+!requirements.txt
+private/
+playwright-report/
+test-results/
+.DS_Store
+Thumbs.db
